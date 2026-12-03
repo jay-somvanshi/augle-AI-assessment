@@ -1,0 +1,19 @@
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.audit_index/
+*.tmp
+
+# images are restored exactly from data/manifest.json
+data/images/
+
+# checkpoints (TensorBoard event files are kept)
+runs/**/*.pt
+
+# personal study guide, not part of the submission
+Project_Guide.pdf
+data/*
+venv
+runs/*

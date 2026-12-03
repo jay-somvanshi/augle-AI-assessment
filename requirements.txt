@@ -1,0 +1,35 @@
+# Python 3.12 (tested on 3.12.4). Every version below is pinned exactly.
+#
+# CPU (default, works everywhere):
+#   pip install -r requirements.txt
+# NVIDIA GPU (same torch version, CUDA 12.1 build):
+#   pip install torch==2.5.0 --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements.txt
+
+# --- deep learning core ---
+torch==2.5.0
+numpy==2.2.6
+
+# --- Phase 1: scraping + zero-shot annotation ---
+playwright==1.65.3
+pyee==16.1.0
+greenlet==3.5.6
+transformers==5.1.0
+huggingface_hub==1.28.0
+tokenizers==0.22.2
+safetensors==0.8.0
+pillow==12.3.0
+
+# --- geometry / COCO ---
+opencv-python-headless==5.0.0.93
+pycocotools==2.0.11
+
+# --- Phase 2: experiment tracking + plots ---
+tensorboard==2.19.0
+protobuf==6.33.6
+matplotlib==3.10.1
+
+# --- Phase 3: LLM client (any OpenAI-compatible server, Ollama default) ---
+openai==3.8.0
+httpx==0.28.1
+pydantic==2.13.5
